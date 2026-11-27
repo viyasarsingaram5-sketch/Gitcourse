@@ -1,2 +1,2 @@
 def login():
-    print("login")
+    print("login / logout")
